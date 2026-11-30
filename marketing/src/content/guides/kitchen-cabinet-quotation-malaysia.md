@@ -96,8 +96,9 @@ If the client changes the layout or upgrades the doors after approving the quote
 
 Kitchen cabinets are usually one section of a bigger renovation. Our free
 [renovation quotation template](/guides/renovation-quotation-template-malaysia) has a carpentry section with the same
-unit, quantity and rate layout, and the [renovation cost per sq ft guide](/guides/renovation-cost-per-sq-ft-malaysia)
-covers the other trades. In [QCON](/), each line keeps your cost and selling price, so you see the margin on the cabinets
+unit, quantity and rate layout, the [built-in wardrobe price guide](/guides/built-in-wardrobe-price-malaysia) covers
+bedroom carpentry, and the [renovation cost per sq ft guide](/guides/renovation-cost-per-sq-ft-malaysia) covers the other
+trades. In [QCON](/), each line keeps your cost and selling price, so you see the margin on the cabinets
 before you send the quote.
 
 ### Sources
