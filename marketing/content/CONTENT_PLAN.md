@@ -20,11 +20,11 @@ Topics marked ⚖️ are tax, legal or regulatory: official sources only.
 - [x] CIDB Registration G1 for Renovation Contractors Malaysia (2026) (2026-11-25): /guides/cidb-registration-malaysia
 - [x] Rewiring Cost Malaysia (2026): Electrical Wiring Quotation Guide (2026-11-27): /guides/electrical-wiring-quotation-malaysia
 - [x] Built-in Wardrobe Price per Ft Malaysia (2026): Quotation Guide (2026-11-30): /guides/built-in-wardrobe-price-malaysia
+- [x] Quotation vs Invoice vs Proforma Invoice Malaysia (2026 Guide) (2026-12-02): /guides/quotation-vs-invoice-malaysia
 
 ## Queue
 
 - [x] SKIPPED: How to write a quotation (Malaysia). Overlaps heavily with the renovation quotation template guide (what to include, format, mistakes).
-- [ ] Quotation vs invoice vs proforma invoice (Malaysia), incl. where e-invoicing fits ⚖️. Search: "quotation vs invoice"
 - [ ] Tiling quotation: price per sq ft by tile type, wastage, skirting. Search: "tiling price per sq ft malaysia"
 - [ ] Renovation contract checklist (Malaysia), with CIDB's renovation contract ⚖️. Search: "renovation contract malaysia"
 - [ ] Office renovation & fit-out cost per sq ft (Malaysia), incl. SST note. Search: "office renovation cost malaysia"

@@ -76,7 +76,8 @@ schedule and the revised contract sum still match.
 ## Payment terms: how many days to pay
 
 A milestone tells the client *when* a payment falls due. You also need to say *how quickly* they must pay. Write it in
-days, for example "payable within 7 days of our invoice".
+days, for example "payable within 7 days of our invoice". If you're unsure when to send a proforma and when a proper
+invoice, see [quotation vs invoice vs proforma invoice](/guides/quotation-vs-invoice-malaysia).
 
 - **CIDB's Standard Terms of Construction Contract for Renovation and Small Projects** lets the parties fill in the
   period. If it's left blank, the client must pay within **7 days** of each payment certificate.

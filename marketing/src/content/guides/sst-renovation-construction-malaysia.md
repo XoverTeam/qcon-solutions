@@ -98,7 +98,8 @@ from before July 2025, check the exact conditions with your tax agent.
 ## Quotations are not invoices
 
 A quotation isn't submitted to LHDN's MyInvois system, and service tax is accounted for on your invoices, not your
-quotes. But showing the tax correctly on the quotation avoids a nasty surprise for the client when the invoice
+quotes (see [quotation vs invoice vs proforma invoice](/guides/quotation-vs-invoice-malaysia) for how the three
+differ). But showing the tax correctly on the quotation avoids a nasty surprise for the client when the invoice
 arrives. For how quotation tools and accounting software split the work, see
 [quotation software in Malaysia](/quotation-software-malaysia).
 
