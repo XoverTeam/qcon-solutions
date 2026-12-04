@@ -54,7 +54,8 @@ cheapest way to do a full renovation.
 - **Screeding to falls**: so water drains to the floor trap.
 - **Waterproofing**: the product, the coverage (floor, and walls up to what height) and the curing time before tiling.
   Quote a fresh membrane, not tiling over the old one.
-- **Tiles**: size, type, and the area for floor and walls separately, with a wastage allowance.
+- **Tiles**: size, type, and the area for floor and walls separately, with a wastage allowance (the
+  [tiling price guide](/guides/tiling-price-malaysia) has rates by tile type and wastage figures).
 - **Plumbing**: which points are kept and which are moved.
 - **Sanitary ware and accessories**: brand and model, or "supplied by client, installation only".
 - **Shower screen, ceiling, lighting and exhaust fan.**
