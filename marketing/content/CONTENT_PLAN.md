@@ -22,11 +22,11 @@ Topics marked ⚖️ are tax, legal or regulatory: official sources only.
 - [x] Built-in Wardrobe Price per Ft Malaysia (2026): Quotation Guide (2026-11-30): /guides/built-in-wardrobe-price-malaysia
 - [x] Quotation vs Invoice vs Proforma Invoice Malaysia (2026 Guide) (2026-12-02): /guides/quotation-vs-invoice-malaysia
 - [x] Tiling Price per Sq Ft Malaysia (2026): Tile Quotation Guide (2026-12-04): /guides/tiling-price-malaysia
+- [x] Renovation Contract Malaysia (2026): Checklist & CIDB Template (2026-12-07): /guides/renovation-contract-malaysia
 
 ## Queue
 
 - [x] SKIPPED: How to write a quotation (Malaysia). Overlaps heavily with the renovation quotation template guide (what to include, format, mistakes).
-- [ ] Renovation contract checklist (Malaysia), with CIDB's renovation contract ⚖️. Search: "renovation contract malaysia"
 - [ ] Office renovation & fit-out cost per sq ft (Malaysia), incl. SST note. Search: "office renovation cost malaysia"
 - [ ] Interior painting quotation: cost per sq ft, paint vs labour, coats. Search: "painting cost per sq ft malaysia"
 - [ ] Provisional sum vs prime cost sum: what they mean in a quotation. Search: "provisional sum vs prime cost"

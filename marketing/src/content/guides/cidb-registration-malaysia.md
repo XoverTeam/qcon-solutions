@@ -126,7 +126,8 @@ Your registration is part of what a client checks before signing, so put it wher
   **RM500,000**, settled by the main contractor who declares the project. On a RM600,000 contract, for example, the
   levy is RM750 (illustrative). Most G1 jobs are below the threshold.
 - **Use a recognised contract.** CIDB's free Standard Terms of Construction Contract for Renovation Work and Small
-  Projects has no minimum or maximum value, and pairs well with an itemised quotation.
+  Projects has no minimum or maximum value, and pairs well with an itemised quotation. The
+  [renovation contract guide](/guides/renovation-contract-malaysia) walks through its clauses and defaults.
 
 ## Related guides
 
