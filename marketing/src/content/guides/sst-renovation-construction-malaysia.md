@@ -42,7 +42,8 @@ own position with your tax agent or the Royal Malaysian Customs Department (RMCD
 2. **Does your taxable work exceed RM1.5 million in 12 months?** If so, you need to register. Only taxable work counts:
    excluded residential work doesn't, as long as your documents show why it's excluded.
 3. **Is this job taxable?** For a registered contractor, work on a shop, office, factory or other non-residential
-   building is generally taxable. Work on a residential building isn't.
+   building is generally taxable. Work on a residential building isn't. (For what office jobs cost before tax, see
+   the [office renovation cost guide](/guides/office-renovation-cost-malaysia).)
 
 ## Renovating homes: the residential exclusion
 

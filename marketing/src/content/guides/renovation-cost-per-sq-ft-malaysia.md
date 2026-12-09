@@ -34,7 +34,7 @@ What usually separates the tiers:
 - **Mid-range**: new kitchen and bathrooms, built-in carpentry, plaster ceiling and electrical work.
 - **Premium / full overhaul**: hacking walls, moving plumbing, premium finishes, extensive custom carpentry, and layout changes on landed homes.
 
-The per-sq-ft figure is based on the **built-up area** of the home, not just the floor area you work on.
+The per-sq-ft figure is based on the **built-up area** of the home, not just the floor area you work on. For offices, see the [office renovation cost guide](/guides/office-renovation-cost-malaysia).
 
 ## Renovation rates by trade
 
