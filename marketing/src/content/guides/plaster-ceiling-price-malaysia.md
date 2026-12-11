@@ -122,7 +122,7 @@ ceiling" so often leaves a contractor short.
 - **Frame:** metal furring or a suspended grid. ClickBina recommends galvanised steel C-channel at 600mm centres over
   timber.
 - **Finish:** joint taping and how many skim coats. ClickBina suggests two passes as a minimum.
-- **Painting:** included or not, and how many coats.
+- **Painting:** included or not, and how many coats. The [painting cost guide](/guides/painting-cost-malaysia) has 2026 rates per sq ft.
 - **Timeline:** ClickBina puts a 100–150 sq ft room at 1–2 days for framing, boarding and jointing, plus 1–2 days for
   skim and sanding after drying, and a whole apartment at 5–10 working days.
 - **Exclusions and validity:** wiring, light fittings, scaffolding and how long the price holds.

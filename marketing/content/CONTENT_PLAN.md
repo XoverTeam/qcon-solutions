@@ -24,11 +24,11 @@ Topics marked ⚖️ are tax, legal or regulatory: official sources only.
 - [x] Tiling Price per Sq Ft Malaysia (2026): Tile Quotation Guide (2026-12-04): /guides/tiling-price-malaysia
 - [x] Renovation Contract Malaysia (2026): Checklist & CIDB Template (2026-12-07): /guides/renovation-contract-malaysia
 - [x] Office Renovation Cost Malaysia (2026): Fit-Out Price per Sq Ft (2026-12-09): /guides/office-renovation-cost-malaysia
+- [x] Painting Cost per Sq Ft Malaysia (2026): Painting Quotation Guide (2026-12-11): /guides/painting-cost-malaysia
 
 ## Queue
 
 - [x] SKIPPED: How to write a quotation (Malaysia). Overlaps heavily with the renovation quotation template guide (what to include, format, mistakes).
-- [ ] Interior painting quotation: cost per sq ft, paint vs labour, coats. Search: "painting cost per sq ft malaysia"
 - [ ] Provisional sum vs prime cost sum: what they mean in a quotation. Search: "provisional sum vs prime cost"
 - [ ] Condo renovation rules: management approval, renovation deposit, working hours ⚖️. Search: "condo renovation rules malaysia"
 - [ ] Bill of quantities (BQ) for renovation: what it is, template layout. Search: "bill of quantities renovation"
