@@ -44,7 +44,9 @@ Many IDs do both: areas as the main sections, with each line naming the trade an
 1. **Design fee**: the model, and what's included (site measurement, layout, 3D renderings, construction drawings,
    number of revisions, site supervision).
 2. **Build works by area or trade**, with unit, quantity, rate and a clear specification on every line.
-3. **Provisional sums** for items still to be chosen: light fittings, wallpaper, sanitary ware, feature tiles.
+3. **Provisional sums** for items still to be chosen: light fittings, wallpaper, sanitary ware, feature tiles. The
+   [provisional sum vs prime cost sum guide](/guides/provisional-sum-vs-prime-cost-malaysia) explains how these
+   allowances are adjusted at the final account.
 4. **Loose furniture and decor**, listed separately if you supply them.
 5. **Exclusions**: appliances, curtains, management deposits, authority fees, whatever isn't yours.
 6. **Validity**: how long the prices hold.

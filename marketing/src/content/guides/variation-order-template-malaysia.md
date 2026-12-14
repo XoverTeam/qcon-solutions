@@ -49,7 +49,9 @@ work is done, when you have no leverage left. A signed VO before the work:
 - **keeps the contract sum current**, so the final bill has no surprises for either side.
 
 CIDB's standard Contract for Renovation and Small Projects follows the same principle: instructions must be dated
-and in writing, and varied work is valued at the contract rates, or at fair market rates where there is no contract rate.
+and in writing, and varied work is valued at the contract rates, or at fair market rates where there is no contract rate. Allowances
+in the quotation work differently: see [provisional sum vs prime cost sum](/guides/provisional-sum-vs-prime-cost-malaysia)
+for how those are settled.
 
 ## How to fill in a variation order
 
