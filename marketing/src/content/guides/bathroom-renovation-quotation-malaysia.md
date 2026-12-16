@@ -49,7 +49,7 @@ cheapest way to do a full renovation.
 
 ## What to include in a bathroom quotation
 
-- **Protection and permits**: floor and lift protection, and management approval in condos.
+- **Protection and permits**: floor and lift protection, and [management approval in condos](/guides/condo-renovation-rules-malaysia).
 - **Hacking**: what's removed (floor tiles, wall tiles, existing fittings, bathtub) and debris disposal.
 - **Screeding to falls**: so water drains to the floor trap.
 - **Waterproofing**: the product, the coverage (floor, and walls up to what height) and the curing time before tiling.

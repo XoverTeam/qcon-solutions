@@ -26,11 +26,11 @@ Topics marked ⚖️ are tax, legal or regulatory: official sources only.
 - [x] Office Renovation Cost Malaysia (2026): Fit-Out Price per Sq Ft (2026-12-09): /guides/office-renovation-cost-malaysia
 - [x] Painting Cost per Sq Ft Malaysia (2026): Painting Quotation Guide (2026-12-11): /guides/painting-cost-malaysia
 - [x] Provisional Sum vs Prime Cost Sum: Quotation Guide Malaysia (2026-12-14): /guides/provisional-sum-vs-prime-cost-malaysia
+- [x] Condo Renovation Rules Malaysia (2026): Approval, Deposit, Hours (2026-12-16): /guides/condo-renovation-rules-malaysia
 
 ## Queue
 
 - [x] SKIPPED: How to write a quotation (Malaysia). Overlaps heavily with the renovation quotation template guide (what to include, format, mistakes).
-- [ ] Condo renovation rules: management approval, renovation deposit, working hours ⚖️. Search: "condo renovation rules malaysia"
 - [ ] Bill of quantities (BQ) for renovation: what it is, template layout. Search: "bill of quantities renovation"
 - [ ] Kitchen renovation cost Malaysia (whole kitchen: hacking, wet works, cabinets, tops). Search: "kitchen renovation cost malaysia"
 - [ ] Quotation validity period: how long, what to write, price changes. Search: "quotation validity period"

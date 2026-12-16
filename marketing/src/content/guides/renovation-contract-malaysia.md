@@ -54,7 +54,7 @@ Use this list to check your own contract, or the blanks you fill in on the CIDB 
 | Termination | Grounds, notice and cure periods for both sides | 7-day notice and cure periods |
 | Disputes | Negotiation, mediation, arbitration or court | Negotiation, mediation, then arbitration |
 
-Qanvast adds one item homeowners often forget: who handles **permissions**, such as condo management approval, work
+Qanvast adds one item homeowners often forget: who handles **permissions**, such as [condo management approval](/guides/condo-renovation-rules-malaysia), work
 permits and access passes. Mah Weng Kwai warns that external works may need approved plans from the local council under
 the Street, Drainage and Building Act 1974 and the Uniform Building By-Laws 1984, and that strata properties have their
 own house rules. Say in the contract who applies and who pays.
