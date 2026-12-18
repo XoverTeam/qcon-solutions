@@ -123,7 +123,7 @@ So use them sparingly, and only where they protect both of you:
   sum: miscellaneous" invites a dispute.
 - **Explain the adjustment rule** in one line in your terms: unused amounts are credited, extra costs are added.
 - **Show allowances in a separate section** of the quotation, so the client sees the fixed price and the allowances
-  at a glance.
+  at a glance. The [renovation BQ guide](/guides/bill-of-quantities-renovation-malaysia) has a sample layout.
 
 Designing Buildings makes a similar point: both kinds of sum add uncertainty to the contract sum, so they're best
 kept to a minimum.

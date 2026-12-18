@@ -51,7 +51,8 @@ an example only: replace the illustrative quantities and rates with your own.
    600 × 600mm homogeneous floor tiles, 450 sq ft @ RM11" doesn't. Lump-sum quotes with no breakdown are one
    of the first red flags homeowner guides warn about.
 4. **Unit, quantity and rate on every line.** This is what lets you re-measure fairly and price variations
-   consistently later.
+   consistently later. Our [bill of quantities guide](/guides/bill-of-quantities-renovation-malaysia) shows how to
+   measure and lay out those lines.
 5. **Exclusions.** Say what's *not* included: loose furniture, appliances, light fittings, management deposits, authority fees.
 6. **Validity period.** Material prices move. A clear "valid for 30 days" protects you.
 7. **A payment schedule tied to milestones**, not dates.
